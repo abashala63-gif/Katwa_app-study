@@ -1,0 +1,10 @@
+{
+  "name": "خطوة — رفيقك الذكي في الدراسة",
+  "short_name": "خطوة",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#1E5631",
+  "dir": "rtl",
+  "lang": "ar"
+}
