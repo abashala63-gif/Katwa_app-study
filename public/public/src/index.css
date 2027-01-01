@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: 'Tajawal', sans-serif;
+    --font-body: 'IBM Plex Sans Arabic', sans-serif;
+    --forest: #1E5631;
+    --gold: #C59B27;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+  }
+
+  body {
+    font-family: var(--font-body);
+  }
+}
+
+.surface-card {
+  @apply bg-white dark:bg-[#16221B] border border-[#E6E1D6] dark:border-[#24382C] rounded-2xl shadow-sm transition-all duration-200;
+}
+
+.gold-glow {
+  box-shadow: 0 8px 24px -6px rgba(197, 155, 39, 0.35);
+}
+
+.forest-glow {
+  box-shadow: 0 8px 24px -6px rgba(30, 86, 49, 0.3);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(30, 86, 49, 0.25);
+  border-radius: 999px;
+}
